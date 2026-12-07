@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "updated": "2026-12-07",
+  "groups": [
+    {
+      "label": "qa_popular",
+      "services": [
+        {"name": "Netflix", "price": 13.49, "category": "streaming", "domain": "netflix.com", "kind": "subscription", "key": "netflix"},
+        {"name": "Spotify", "price": 12.14, "category": "music", "domain": "spotify.com", "kind": "subscription", "key": "spotify"},
+        {"name": "Amazon Prime", "price": 6.99, "category": "streaming", "domain": "amazon.fr", "kind": "subscription", "key": "amazon_prime"},
+        {"name": "Disney+", "price": 9.99, "category": "streaming", "domain": "disneyplus.com", "kind": "subscription", "key": "disney_plus"},
+        {"name": "iCloud+", "price": 2.99, "category": "cloud", "domain": "icloud.com", "kind": "subscription", "key": "apple"},
+        {"name": "Basic-Fit", "price": 24.99, "category": "sport", "domain": "basic-fit.com", "kind": "subscription", "key": "basic_fit"},
+        {"name": "Forfait mobile", "price": 15.99, "category": "telecom", "kind": "charge"},
+        {"name": "Box internet", "price": 29.99, "category": "telecom", "kind": "charge"},
+        {"name": "Loyer", "price": 650.0, "category": "housing", "kind": "charge"},
+        {"name": "Électricité", "price": 75.0, "category": "energy", "kind": "charge"}
+      ]
+    },
+    {
+      "label": "qa_streaming",
+      "services": [
+        {"name": "Netflix", "price": 13.49, "category": "streaming", "domain": "netflix.com", "kind": "subscription", "key": "netflix"},
+        {"name": "Amazon Prime", "price": 6.99, "category": "streaming", "domain": "amazon.fr", "kind": "subscription", "key": "amazon_prime"},
+        {"name": "Disney+", "price": 9.99, "category": "streaming", "domain": "disneyplus.com", "kind": "subscription", "key": "disney_plus"},
+        {"name": "Canal+", "price": 22.99, "category": "streaming", "domain": "canalplus.com", "kind": "subscription", "key": "canal_plus"},
+        {"name": "Max", "price": 9.99, "category": "streaming", "domain": "max.com", "kind": "subscription"},
+        {"name": "Apple TV+", "price": 9.99, "category": "streaming", "domain": "tv.apple.com", "kind": "subscription"},
+        {"name": "Paramount+", "price": 7.99, "category": "streaming", "domain": "paramountplus.com", "kind": "subscription"},
+        {"name": "YouTube Premium", "price": 12.99, "category": "streaming", "domain": "youtube.com", "kind": "subscription", "key": "google"},
+        {"name": "Crunchyroll", "price": 6.99, "category": "streaming", "domain": "crunchyroll.com", "kind": "subscription"},
+        {"name": "DAZN", "price": 29.99, "category": "streaming", "domain": "dazn.com", "kind": "subscription"},
+        {"name": "beIN Sports", "price": 15.0, "category": "streaming", "domain": "beinsports.com", "kind": "subscription"},
+        {"name": "Twitch", "price": 8.99, "category": "streaming", "domain": "twitch.tv", "kind": "subscription"}
+      ]
+    },
+    {
+      "label": "qa_music",
+      "services": [
+        {"name": "Spotify", "price": 12.14, "category": "music", "domain": "spotify.com", "kind": "subscription", "key": "spotify"},
+        {"name": "Deezer", "price": 11.99, "category": "music", "domain": "deezer.com", "kind": "subscription", "key": "deezer"},
+        {"name": "Apple Music", "price": 10.99, "category": "music", "domain": "music.apple.com", "kind": "subscription"},
+        {"name": "YouTube Music", "price": 10.99, "category": "music", "domain": "music.youtube.com", "kind": "subscription"},
+        {"name": "Amazon Music", "price": 10.99, "category": "music", "domain": "music.amazon.fr", "kind": "subscription"},
+        {"name": "Tidal", "price": 10.99, "category": "music", "domain": "tidal.com", "kind": "subscription"},
+        {"name": "Audible", "price": 9.95, "category": "music", "domain": "audible.fr", "kind": "subscription"}
+      ]
+    },
+    {
+      "label": "qa_telecom",
+      "services": [
+        {"name": "Orange", "price": 29.99, "category": "telecom", "domain": "orange.fr", "kind": "charge", "key": "orange"},
+        {"name": "SFR", "price": 28.99, "category": "telecom", "domain": "sfr.fr", "kind": "charge", "key": "sfr"},
+        {"name": "Bouygues Telecom", "price": 26.99, "category": "telecom", "domain": "bouyguestelecom.fr", "kind": "charge"},
+        {"name": "Free", "price": 19.99, "category": "telecom", "domain": "free.fr", "kind": "charge", "key": "free"},
+        {"name": "Free Mobile", "price": 19.99, "category": "telecom", "domain": "free.fr", "kind": "charge"},
+        {"name": "Sosh", "price": 15.99, "category": "telecom", "domain": "sosh.fr", "kind": "charge"},
+        {"name": "RED by SFR", "price": 15.99, "category": "telecom", "domain": "red-by-sfr.fr", "kind": "charge"},
+        {"name": "B&You", "price": 14.99, "category": "telecom", "domain": "bouyguestelecom.fr", "kind": "charge"}
+      ]
+    },
+    {
+      "label": "qa_home",
+      "services": [
+        {"name": "Loyer", "price": 650.0, "category": "housing", "kind": "charge"},
+        {"name": "Charges de copropriété", "price": 120.0, "category": "housing", "kind": "charge"},
+        {"name": "Électricité", "price": 75.0, "category": "energy", "kind": "charge"},
+        {"name": "EDF", "price": 75.0, "category": "energy", "domain": "edf.fr", "kind": "charge"},
+        {"name": "Engie", "price": 80.0, "category": "energy", "domain": "engie.fr", "kind": "charge"},
+        {"name": "TotalEnergies", "price": 75.0, "category": "energy", "domain": "totalenergies.fr", "kind": "charge"},
+        {"name": "Gaz", "price": 60.0, "category": "energy", "kind": "charge"},
+        {"name": "Eau", "price": 30.0, "category": "energy", "kind": "charge"},
+        {"name": "Taxe foncière", "price": 90.0, "category": "housing", "kind": "charge"}
+      ]
+    },
+    {
+      "label": "qa_insurance",
+      "services": [
+        {"name": "Assurance habitation", "price": 15.0, "category": "insurance", "kind": "charge"},
+        {"name": "Assurance auto", "price": 55.0, "category": "insurance", "kind": "charge"},
+        {"name": "Mutuelle", "price": 45.0, "category": "health", "kind": "charge"},
+        {"name": "MAIF", "price": 40.0, "category": "insurance", "domain": "maif.fr", "kind": "charge"},
+        {"name": "MACIF", "price": 40.0, "category": "insurance", "domain": "macif.fr", "kind": "charge"},
+        {"name": "MAAF", "price": 40.0, "category": "insurance", "domain": "maaf.fr", "kind": "charge"},
+        {"name": "AXA", "price": 40.0, "category": "insurance", "domain": "axa.fr", "kind": "charge"},
+        {"name": "Alan", "price": 50.0, "category": "health", "domain": "alan.com", "kind": "charge"},
+        {"name": "Assurance mobile", "price": 9.99, "category": "insurance", "kind": "charge"}
+      ]
+    },
+    {
+      "label": "qa_transport",
+      "services": [
+        {"name": "Navigo", "price": 88.8, "category": "transport", "domain": "iledefrance-mobilites.fr", "kind": "charge"},
+        {"name": "Abonnement TCL", "price": 74.0, "category": "transport", "domain": "tcl.fr", "kind": "charge"},
+        {"name": "Carte Avantage SNCF", "price": 4.1, "category": "transport", "domain": "sncf-connect.com", "kind": "subscription"},
+        {"name": "Crédit auto", "price": 250.0, "category": "transport", "kind": "credit"},
+        {"name": "Location voiture (LOA)", "price": 300.0, "category": "transport", "kind": "credit"},
+        {"name": "Vélib'", "price": 3.1, "category": "transport", "domain": "velib-metropole.fr", "kind": "subscription"}
+      ]
+    },
+    {
+      "label": "qa_sport",
+      "services": [
+        {"name": "Basic-Fit", "price": 24.99, "category": "sport", "domain": "basic-fit.com", "kind": "subscription", "key": "basic_fit"},
+        {"name": "Fitness Park", "price": 29.95, "category": "sport", "domain": "fitnesspark.fr", "kind": "subscription"},
+        {"name": "Neoness", "price": 19.9, "category": "sport", "domain": "neoness.fr", "kind": "subscription"},
+        {"name": "On Air", "price": 29.99, "category": "sport", "domain": "onair-fitness.fr", "kind": "subscription"},
+        {"name": "Keepcool", "price": 29.9, "category": "sport", "domain": "keepcool.fr", "kind": "subscription"},
+        {"name": "Strava", "price": 5.99, "category": "sport", "domain": "strava.com", "kind": "subscription"}
+      ]
+    },
+    {
+      "label": "qa_cloud",
+      "services": [
+        {"name": "iCloud+", "price": 2.99, "category": "cloud", "domain": "icloud.com", "kind": "subscription", "key": "apple"},
+        {"name": "Google One", "price": 1.99, "category": "cloud", "domain": "one.google.com", "kind": "subscription", "key": "google"},
+        {"name": "Microsoft 365", "price": 10.0, "category": "cloud", "domain": "microsoft.com", "kind": "subscription"},
+        {"name": "ChatGPT Plus", "price": 23.0, "category": "cloud", "domain": "openai.com", "kind": "subscription"},
+        {"name": "Claude Pro", "price": 21.6, "category": "cloud", "domain": "claude.ai", "kind": "subscription"},
+        {"name": "Dropbox", "price": 11.99, "category": "cloud", "domain": "dropbox.com", "kind": "subscription"},
+        {"name": "Adobe Creative Cloud", "price": 67.01, "category": "cloud", "domain": "adobe.com", "kind": "subscription"},
+        {"name": "Canva Pro", "price": 11.99, "category": "cloud", "domain": "canva.com", "kind": "subscription"},
+        {"name": "NordVPN", "price": 12.99, "category": "cloud", "domain": "nordvpn.com", "kind": "subscription"},
+        {"name": "Apple One", "price": 19.95, "category": "cloud", "domain": "apple.com", "kind": "subscription"}
+      ]
+    },
+    {
+      "label": "qa_gaming",
+      "services": [
+        {"name": "PlayStation Plus", "price": 8.99, "category": "gaming", "domain": "playstation.com", "kind": "subscription"},
+        {"name": "Xbox Game Pass", "price": 14.99, "category": "gaming", "domain": "xbox.com", "kind": "subscription"},
+        {"name": "Nintendo Switch Online", "price": 3.99, "category": "gaming", "domain": "nintendo.com", "kind": "subscription"},
+        {"name": "EA Play", "price": 5.99, "category": "gaming", "domain": "ea.com", "kind": "subscription"},
+        {"name": "Ubisoft+", "price": 17.99, "category": "gaming", "domain": "ubisoft.com", "kind": "subscription"},
+        {"name": "Discord Nitro", "price": 9.99, "category": "gaming", "domain": "discord.com", "kind": "subscription"}
+      ]
+    },
+    {
+      "label": "qa_press",
+      "services": [
+        {"name": "Le Monde", "price": 11.99, "category": "press", "domain": "lemonde.fr", "kind": "subscription"},
+        {"name": "Le Figaro", "price": 15.99, "category": "press", "domain": "lefigaro.fr", "kind": "subscription"},
+        {"name": "L'Équipe", "price": 14.99, "category": "press", "domain": "lequipe.fr", "kind": "subscription"},
+        {"name": "Mediapart", "price": 11.0, "category": "press", "domain": "mediapart.fr", "kind": "subscription"},
+        {"name": "Cafeyn", "price": 9.99, "category": "press", "domain": "cafeyn.co", "kind": "subscription"},
+        {"name": "Kindle Unlimited", "price": 9.99, "category": "press", "domain": "amazon.fr", "kind": "subscription"}
+      ]
+    },
+    {
+      "label": "qa_other",
+      "services": [
+        {"name": "Tinder", "price": 12.99, "category": "other", "domain": "tinder.com", "kind": "subscription"},
+        {"name": "LinkedIn Premium", "price": 39.99, "category": "other", "domain": "linkedin.com", "kind": "subscription"},
+        {"name": "HelloFresh", "price": 60.0, "category": "other", "domain": "hellofresh.fr", "kind": "subscription"},
+        {"name": "Deliveroo Plus", "price": 5.99, "category": "other", "domain": "deliveroo.fr", "kind": "subscription"},
+        {"name": "Uber One", "price": 5.99, "category": "other", "domain": "uber.com", "kind": "subscription"}
+      ]
+    }
+  ],
+  "priceChanges": [],
+  "guides": {}
+}

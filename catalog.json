@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "groups": [
     {
       "label": "qa_popular",
@@ -90,7 +90,7 @@
     {
       "label": "qa_transport",
       "services": [
-        {"name": "Navigo", "price": 88.8, "category": "transport", "domain": "iledefrance-mobilites.fr", "kind": "charge"},
+        {"name": "Navigo", "price": 90.8, "category": "transport", "domain": "iledefrance-mobilites.fr", "kind": "charge"},
         {"name": "Abonnement TCL", "price": 74.0, "category": "transport", "domain": "tcl.fr", "kind": "charge"},
         {"name": "Carte Avantage SNCF", "price": 4.1, "category": "transport", "domain": "sncf-connect.com", "kind": "subscription"},
         {"name": "Crédit auto", "price": 250.0, "category": "transport", "kind": "credit"},
@@ -157,6 +157,8 @@
       ]
     }
   ],
-  "priceChanges": [],
+  "priceChanges": [
+    {"name": "Navigo", "aliases": ["Pass Navigo", "Passe Navigo"], "from": 90.8, "to": 93.4, "date": "2027-01-01", "note": "Île-de-France Mobilités, grille tarifaire 2027 (forfait mensuel toutes zones)"}
+  ],
   "guides": {}
 }

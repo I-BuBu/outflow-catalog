@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-28",
   "groups": [
     {
       "label": "qa_popular",
       "services": [
-        {"name": "Netflix", "price": 13.49, "category": "streaming", "domain": "netflix.com", "kind": "subscription", "key": "netflix"},
+        {"name": "Netflix", "price": 14.99, "category": "streaming", "domain": "netflix.com", "kind": "subscription", "key": "netflix"},
         {"name": "Spotify", "price": 12.14, "category": "music", "domain": "spotify.com", "kind": "subscription", "key": "spotify"},
         {"name": "Amazon Prime", "price": 6.99, "category": "streaming", "domain": "amazon.fr", "kind": "subscription", "key": "amazon_prime"},
         {"name": "Disney+", "price": 9.99, "category": "streaming", "domain": "disneyplus.com", "kind": "subscription", "key": "disney_plus"},
@@ -20,7 +20,7 @@
     {
       "label": "qa_streaming",
       "services": [
-        {"name": "Netflix", "price": 13.49, "category": "streaming", "domain": "netflix.com", "kind": "subscription", "key": "netflix"},
+        {"name": "Netflix", "price": 14.99, "category": "streaming", "domain": "netflix.com", "kind": "subscription", "key": "netflix"},
         {"name": "Amazon Prime", "price": 6.99, "category": "streaming", "domain": "amazon.fr", "kind": "subscription", "key": "amazon_prime"},
         {"name": "Disney+", "price": 9.99, "category": "streaming", "domain": "disneyplus.com", "kind": "subscription", "key": "disney_plus"},
         {"name": "Canal+", "price": 22.99, "category": "streaming", "domain": "canalplus.com", "kind": "subscription", "key": "canal_plus"},
@@ -158,7 +158,8 @@
     }
   ],
   "priceChanges": [
-    {"name": "Navigo", "aliases": ["Pass Navigo", "Passe Navigo"], "from": 90.8, "to": 93.4, "date": "2027-01-01", "note": "Île-de-France Mobilités, grille tarifaire 2027 (forfait mensuel toutes zones)"}
+    {"name": "Navigo", "aliases": ["Pass Navigo", "Passe Navigo"], "from": 90.8, "to": 93.4, "date": "2027-01-01", "note": "Île-de-France Mobilités, grille tarifaire 2027 (forfait mensuel toutes zones)"},
+    {"name": "Canal+", "aliases": ["Canal Plus", "Canal"], "from": 19.99, "to": 21.99, "date": "2027-02-01", "note": "Hausse TVA répercutée (~10 %, variable selon l'offre), au renouvellement - Les Numériques, 23/12/2026"}
   ],
   "guides": {}
 }
